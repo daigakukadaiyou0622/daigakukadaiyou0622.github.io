@@ -1,0 +1,248 @@
+@charset "utf-8";
+
+body{
+    font-family: "Hiragino Maru Gothic ProN",
+                 "Yu Gothic",
+                 "メイリオ",
+                 sans-serif;
+}
+
+.container {
+    width: 960px;
+    margin: 0 auto;
+}
+
+.header{
+    position: relative;
+    width: 100%;
+    height: 350px;      /* ヘッダーの高さ */
+    overflow: hidden;
+}
+
+/* 背景画像 */
+.pattern{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;   /* 画面いっぱいに表示 */
+    z-index: 1;
+}
+
+/* 前面 */
+.header-content{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    z-index: 2;
+}
+
+/* タイトル */
+.header-content h1{
+    color: white;
+    font-size: 40px;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 8px black;
+    background: none;   /* 背景色を消す */
+}
+
+/* タイトル画像 */
+.header-content img{
+    display: block;
+    margin: 0 auto;
+}
+
+nav ul {
+	font-weight: bold;
+	text-align: right;
+	padding-top: 26px;
+	padding-bottom: 5px;
+}
+
+h1{
+     color:#aaaaaa;
+     background-color:azure;
+	font-family: 'Courier New', Courier, monospace;
+	width: 960px;
+	margin: 0 auto;
+}
+footer{
+	background-color:#c0c0c0;
+}
+
+.subhead{
+	background-color:#808000;
+}
+
+
+body{
+    width: 960px;
+    margin: 0 auto;
+    background-color:#ffffff;
+    color:#333333;
+}
+
+.catch{
+	position: absolute;
+	top: 400px;
+	right: 30px;
+	color: #ffffff;
+	text-shadow: 0px 5px 10px #000000;
+	background-color: rgba(0, 0, 0, 5);
+}
+
+nav li {
+	display: inline;
+	padding-left: 10px;
+	padding-right: 12px;
+	border-right: 1px solid #ffffff;
+	margin: 0
+	;
+}
+
+.header-in {
+	width: 960px;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+.point-img {
+	box-shadow: 0px 0px 10px 3px #aaaaaa;
+	border-radius: 10px;
+}
+
+/* 959px以下の場合 */
+@media (max-width: 959px){
+	header img {
+		float: none;
+	}
+
+	nav ul {
+		text-align: left;
+		padding: 0;
+		margin-left: 10px;
+		border: 1px solid lime;
+}
+	}
+
+	article{
+    max-width: 960px;
+    width: 90%;
+    margin: 30px auto 0 auto;
+}
+
+article{
+    max-width: 960px;
+    width: 90%;
+    margin: 0 auto;
+    text-align: center;
+}
+
+table{
+    margin: 0 auto;
+}
+
+ul{
+    display: inline-block;
+    text-align: left; /* リストは左揃えのまま */
+}
+
+	article img {
+		max-width: 100%;
+	}
+
+p {
+  text-decoration: underline;
+}
+
+a:link {
+  color: blue;
+}
+
+a:visited {
+  color: purple;
+}
+
+a:hover {
+  color: red;
+}
+
+a:active {
+  color: orange;
+}
+
+@charset "utf-8";
+
+body{
+    max-width: 960px;
+    width: 90%;
+    margin: 0 auto;
+    color: #333;
+    background-color: rgb(254, 255, 224);
+}
+
+/* h1を中央寄せ */
+h1{
+    text-align: center;
+}
+
+/* 画像を中央寄せ */
+header img{
+    display: block;
+    margin: 0 auto;
+}
+
+/* 表を中央寄せ */
+table{
+    margin: 30px auto;
+}
+
+/* 文章部分 */
+article,
+section{
+    text-align: center;
+}
+
+/* リストは左揃えで中央配置 */
+ul,
+ol{
+    display: inline-block;
+    text-align: left;
+}
+
+h1{
+    color:#ffffff;
+     background-color:rgb(163, 165, 165);
+	font-family: 'Courier New', Courier, monospace;
+	width: 960px;
+	margin: 0 auto;
+}
+
+
+
+p {
+  text-decoration: underline;
+}
+
+a:link {
+  color: blue;
+}
+
+a:visited {
+  color: purple;
+}
+
+a:hover {
+  color: red;
+}
+
+a:active {
+  color: orange;
+}
+
+footer{
+	background-color:#c0c0c0;
+}
