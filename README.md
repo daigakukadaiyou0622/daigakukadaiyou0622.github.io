@@ -1,0 +1,1 @@
+# daigakukadaiyou0622.github.io
